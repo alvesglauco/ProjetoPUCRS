@@ -1,4 +1,5 @@
 ﻿using Microsoft.AspNetCore.Mvc;
+using Microsoft.AspNetCore.Mvc.Versioning;
 using ProjetoPUCRSAPI.Interfaces;
 using ProjetoPUCRSAPI.Models;
 
@@ -17,6 +18,7 @@ namespace ProjetoPUCRSAPI.Controllers
 
 
     [ApiController]
+    [ApiVersion("1.0")]
     [Route("api/[controller]/v{version:apiVersion}")]
     public class ImpactoAmbientalController : ControllerBase
     {
